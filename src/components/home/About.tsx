@@ -54,7 +54,7 @@ export default function About({ content, title }: AboutProps) {
                                 <strong
                                     className={
                                         isAdvisor
-                                            ? 'font-semibold text-primary underline underline-offset-4 decoration-accent decoration-2'
+                                            ? 'font-semibold text-primary underline underline-offset-4 decoration-black dark:decoration-neutral-200'
                                             : 'font-semibold text-primary'
                                     }
                                 >

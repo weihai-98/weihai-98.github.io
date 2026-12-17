@@ -1,4 +1,4 @@
 type = "publication"
 title = "Publications"
-description = "Ordered by year (newest first). Equal contribution co-first authors are underlined; corresponding authors are marked with †."
+description = "Equal contribution co-first authors are underlined; corresponding authors are marked with †."
 source = "publications.bib"

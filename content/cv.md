@@ -4,6 +4,8 @@
 - Department of Electronic and Computer Engineering, Hong Kong
 - Advisor: Prof. Yuan Xie
 
+## Intern Experience
+
 **ByteDance, Seed-3D Team** — Research Intern, *2025.3 – 2025.5*
 - Accelerated 3D texture generation (DiT) models, focusing on fine-grained CUDA kernel optimization and attention acceleration.
 - Evaluated 3D texture generation quality and resolved precision-induced training non-convergence issues when using FlashAttention.

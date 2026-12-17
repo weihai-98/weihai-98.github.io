@@ -6,6 +6,8 @@ I have published first-author papers in top-tier conferences and journals includ
 
 ### Work Experience
 - **The Hong Kong University of Science and Technology (HKUST)** — Postdoctoral Fellow, Department of Electronic and Computer Engineering *(2026.7 – Present)*
+
+### Intern Experience
 - **ByteDance, Seed-3D Team** — Research Intern *(2025.3 – 2025.5)*: Worked on accelerating 3D texture generation (DiT) models via fine-grained CUDA kernel and attention optimizations, evaluating generation quality, and resolving FlashAttention precision-induced training non-convergence.
 
 ### Education
