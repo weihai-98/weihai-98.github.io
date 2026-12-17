@@ -189,7 +189,7 @@ const SITE_DATA = {
       primaryContribution: true,
       tags: ["MoE", "Pruning"],
       paper: "https://openreview.net/pdf?id=SGIQXw1OGu",
-      code: "https://github.com/Saul-James/RaGEP",
+      code: "https://github.com/weihai-98/RaGEP",
     },
     {
       title:
@@ -200,7 +200,7 @@ const SITE_DATA = {
       primaryContribution: true,
       tags: [ "LLM", "Offloading"],
       paper: "",
-      code: "",
+      code: "https://github.com/weihai-98/AdaOff",
     },
     {
       title:
@@ -220,7 +220,7 @@ const SITE_DATA = {
       primaryContribution: true,
       tags: [ "MoE", "Offloading"],
       paper: "https://arxiv.org/abs/2602.03495",
-      code: "https://anonymous.4open.science/r/DALI-1",
+      code: "https://github.com/weihai-98/DALI",
     },
     {
       title:
@@ -359,7 +359,7 @@ const SITE_DATA = {
       primaryContribution: true,
       tags: [ "GPU", "GNN Training"],
       paper: "https://arxiv.org/abs/2409.14939",
-      code: "https://github.com/a1bc2def6g/fastgl-ae",
+      code: "https://github.com/weihai-98/fastgl-ae",
     },
     {
       title: "A2Q: Aggregation-Aware Quantization for Graph Neural Networks",
