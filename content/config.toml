@@ -1,0 +1,65 @@
+[site]
+title = "Zeyu Zhu"
+description = "Postdoctoral Fellow at The Hong Kong University of Science and Technology (HKUST). Research in AI chip design, ML systems, heterogeneous computing, and neural network model compression."
+favicon = "/favicon.svg"
+last_updated = "December 2026"
+
+[author]
+name = "Zeyu Zhu"
+title = "Postdoctoral Fellow"
+institution = "The Hong Kong University of Science and Technology"
+avatar = "/profile.jpg"
+
+[social]
+email = "zzy2tt@163.com"
+location = "Hong Kong"
+location_details = [
+  "Department of Electronic and Computer Engineering,",
+  "The Hong Kong University of Science and Technology,",
+  "Hong Kong"
+]
+google_scholar = "https://scholar.google.com/citations?user=-el19lQAAAAJ&hl=zh-CN"
+github = "https://github.com/weihai-98"
+
+[features]
+enable_likes = true
+enable_one_page_mode = false
+
+[i18n]
+enabled = false
+locales = ["en"]
+default_locale = "en"
+mode = "fixed"
+fixed_locale = "en"
+persist = false
+switcher = false
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Projects"
+type = "page"
+target = "projects"
+href = "/projects"
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/awards"
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv"

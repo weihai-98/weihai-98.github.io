@@ -1,0 +1,192 @@
+@inproceedings{zhu2027dali,
+  selected = {true},
+  title = {DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs},
+  author = {Zeyu Zhu and Gang Li and Peisong Wang and Zitao Mo and Minnan Pei and Zhuoran Song and Xiaoyao Liang and Jian Cheng},
+  booktitle = {IEEE International Symposium on High-Performance Computer Architecture (HPCA 2027, CCF-A)},
+  year = {2027},
+  month = feb,
+  url = {https://arxiv.org/abs/2602.03495},
+  code = {https://github.com/weihai-98/DALI},
+  preview = {dali.png},
+  description = {A workload-aware hybrid CPU-GPU MoE offloading framework combining Greedy Assignment, HiRes-Guided Prefetching, and Workload-Aware Cache Replacement for 1.34x-11.0x speedups on local PCs.},
+  abstract = {Hybrid-execution offloading provides a practical path to deploying Mixture-of-Experts (MoE) models on local PCs, where their massive parameter footprint would otherwise make inference impractical. However, existing frameworks are poorly matched to the input-dependent and rapidly varying expert workloads of MoE models. To address these limitations, we propose DALI, a workloaD-Aware offLoadIng framework that treats MoE offloading as a workload-driven co-optimization of heterogeneous computation placement and expert movement via Greedy Assignment, HiRes-Guided Prefetching, and Workload-Aware Cache Replacement. Across multiple MoE models and batch sizes, DALI consistently outperforms state-of-the-art offloading frameworks in both prefill and decoding, achieving speedups ranging from 1.34x to 11.0x.},
+  keywords = {MoE, Offloading, Heterogeneous Computing, LLM Inference}
+}
+
+@inproceedings{ni2026acevla,
+  title = {ACE-VLA: Action Centric Evaluation for Token Pruning in Vision-Language-Action Models},
+  author = {Peihuan Ni# and Zeyu Zhu# and Weifan Guan and Gang Li and Zitao Mo and Minnan Pei and Tielong Liu and Junwen Si and Qinghao Hu and Peisong Wang and Jian Cheng*},
+  booktitle = {10th Conference on Robot Learning (CoRL 2026)},
+  year = {2026},
+  month = nov,
+  code = {https://github.com/weihai-98/ACE-VLA},
+  preview = {ace-vla.png},
+  description = {A training-free action-centric visual token pruning framework for Vision-Language-Action models that reduces FLOPs by up to 39.0% with 1.33x-1.57x speedups in simulation and real-world manipulation.},
+  abstract = {Pruning redundant visual tokens is a promising direction for reducing the high inference cost of Vision-Language-Action (VLA) models. We propose the Action-Centric Evaluation (ACE) framework, a training-free pruning approach that scores visual tokens by their influence on action generation via gradient-weighted action relevance, enabling stage-aware visual token pruning for embodied control. Experiments show that ACE reduces FLOPs by up to 39.0%, improving average success rates by 1.7%-2.0% on pi-series backbones with 1.33x-1.36x speedups, and achieving 1.55x-1.57x speedups on OpenVLA-OFT.},
+  keywords = {VLA, Token Pruning, Embodied AI}
+}
+
+@inproceedings{liu2026flute,
+  selected = {true},
+  title = {FLUTE: A LUT-Based Floating-Point Engine for Efficient LLM Acceleration Exploiting Core-Tail Hierarchical Alignment},
+  author = {Tielong Liu# and Zeyu Zhu# and Gang Li and Chen Bai and Zitao Mo and Junwen Si and Peihuan Ni and Peimin Nan and Peisong Wang and Zhuoran Song and Xiaoyao Liang and Jian Cheng},
+  booktitle = {IEEE/ACM International Symposium on Microarchitecture (MICRO 2026, CCF-A)},
+  year = {2026},
+  month = oct,
+  preview = {flute.png},
+  description = {An algorithm-hardware co-design accelerator exploiting Core-Tail Hierarchical Exponent Alignment and a Bipolar Expansion Unit for efficient low-bit floating-point LLM inference.},
+  abstract = {Weight-only low-bit floating-point quantization achieves superior post-quantization accuracy for LLMs, yet naive exponent alignment causes severe bit-plane explosion in LUT-based architectures. We propose FLUTE, an algorithm-hardware co-design accelerator combining Core-Tail Hierarchical Exponent Alignment (CT-HEA) with a Bipolar Expansion Unit (BEU) and PE-level microarchitectural optimizations. FLUTE preserves model accuracy while delivering average improvements of 1.85x-3.13x in performance, 1.62x-6.32x in area efficiency, and 2.37x-6.02x in energy efficiency over FP baselines and state-of-the-art LUT accelerators.},
+  keywords = {LLM, LUT, Floating-Point, Hardware Accelerator}
+}
+
+@inproceedings{hu2026ragep,
+  selected = {true},
+  title = {RaGEP: Rank-aware Geometric Expert Pruning for Mixture-of-Experts Language Models},
+  author = {Wentao Hu# and Zeyu Zhu# and Mingkuan Zhao and Zhenhua An and Yanbo Zhai and Shanhong Yu and Huilin Zhou and Xin Lai and Xiaoyan Zhu and Jiayin Wang*},
+  booktitle = {International Conference on Machine Learning (ICML 2026, CCF-A)},
+  year = {2026},
+  month = jul,
+  url = {https://openreview.net/pdf?id=SGIQXw1OGu},
+  code = {https://github.com/weihai-98/RaGEP},
+  preview = {ragep.png},
+  description = {A two-stage geometric MoE expert pruning framework combining inter-layer Rank-aware Budget Allocation and intra-layer Spectral-Salience Pruning.},
+  abstract = {Sparse Mixture-of-Experts (MoE) architectures suffer from massive static parameter footprints on memory-constrained hardware. We propose Rank-aware Geometric Expert Pruning (RaGEP), which analyzes the representational geometry of expert activations in two coarse-to-fine stages: an inter-layer Rank-aware budget allocation mechanism based on effective rank, and an intra-layer Spectral-Salience Pruning metric harmonizing subspace orthogonality and activation magnitude. Extensive experiments across MoE models demonstrate consistent improvements over state-of-the-art baselines on zero-shot tasks while reducing model size and inference cost.},
+  keywords = {MoE, Expert Pruning, Model Compression}
+}
+
+@inproceedings{zhu2026klmoe,
+  title = {KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence},
+  author = {Zeyu Zhu and Gang Li* and Minnan Pei and Zitao Mo and Peihuan Ni and Peisong Wang and Tielong Liu and Jian Cheng*},
+  booktitle = {63rd ACM/IEEE Design Automation Conference (DAC 2026, CCF-A)},
+  year = {2026},
+  month = jul,
+  doi = {10.1145/3770743.3803904},
+  url = {https://63dac.conference-program.com/presentation/?id=RESEARCH094&sess=sess145},
+  code = {https://anonymous.4open.science/r/KL-MoE-a/README.md},
+  preview = {kl-moe.png},
+  description = {A hierarchical MoE expert pruning framework with KL-divergence scoring and lightweight Linear Restore, achieving up to 12.89% accuracy gain and 1.31x inference speedup.},
+  abstract = {Existing MoE pruning methods often suffer severe accuracy degradation at high pruning ratios. We propose KL-MoE, a hierarchical pruning framework that clusters similar experts, retains the most representative expert per cluster via a KL-divergence scoring mechanism capturing local and global functionality, and introduces Linear Restore to refine pruned MoE layer outputs. KL-MoE yields average gains of 12.89%, 7.24%, and 6.14% over O-Prune, MoE-I2, and HC-SMoE while delivering a 1.31x inference speedup.},
+  keywords = {MoE, Pruning, KL Divergence}
+}
+
+@article{zhu2026adaoff,
+  title = {AdaOff: An Adaptive Offloading Framework for LLMs Inference on Local PCs},
+  author = {Zeyu Zhu and Gang Li* and Zitao Mo and Peisong Wang and Jian Cheng*},
+  journal = {IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD 2026, CCF-A)},
+  year = {2026},
+  month = jun,
+  code = {https://github.com/weihai-98/AdaOff},
+  preview = {adaoff.png},
+  description = {An adaptive CPU-GPU offloading framework with a lightweight Analyzer, Memory-First KV cache optimization, and Order-Aware weight offloading achieving 1.39x-1.75x speedups on local PCs.},
+  abstract = {Existing LLM offloading frameworks on local PCs adopt either CPU-Centric or GPU-Centric inference, which becomes suboptimal across varying memory budgets, hardware platforms, and model scales. We propose AdaOff, which uses a lightweight linear regression Analyzer to predict the performance turning point and select the optimal inference manner, paired with Memory-First and Order-Aware communication optimizations. Extensive experiments show average speedups of 1.75x, 1.41x, and 1.39x over FlexGen, llama.cpp, and PowerInfer.},
+  keywords = {LLM, Offloading, Heterogeneous Systems}
+}
+
+@inproceedings{pei2026degs,
+  title = {DeGS: A Scalable 3DGS Architecture via Decoupled Workload Parsing and Reorganization},
+  author = {MinNan Pei and Gang Li and Zeyu Zhu and Siting Wang and Junwen Si and Zhuoran Song and Yu Feng and Fangxin Liu and Xiaoyao Liang and Jian Cheng},
+  booktitle = {IEEE/ACM International Symposium on Microarchitecture (MICRO 2026, CCF-A)},
+  year = {2026},
+  month = oct,
+  url = {https://arxiv.org/abs/2608.02099},
+  keywords = {3DGS, Architecture}
+}
+
+@inproceedings{liu2026speculative,
+  title = {Boosting the Performance of Tree-Based Speculative Decoding of LLMs on FPGAs},
+  author = {Tielong Liu and Gang Li and Zitao Mo and Zeyu Zhu and Minnan Pei and Jian Cheng},
+  booktitle = {Design, Automation and Test in Europe Conference (DATE 2026, CCF-B)},
+  year = {2026},
+  month = mar,
+  doi = {10.23919/DATE69613.2026.11539704},
+  keywords = {FPGA, LLM, Speculative Decoding}
+}
+
+@inproceedings{ni2026apex,
+  title = {APEX: Integer-only Non-linear Function Approximation for Efficient Cross-Modal Inference},
+  author = {Peihuan Ni and Zitao Mo and Tielong Liu and Hongli Wen and Zeyu Zhu and Minnan Pei and Junwen Si and Weifan Guan and Peisong Wang and Qinghao Hu and Gang Li and Jian Cheng},
+  booktitle = {Design, Automation and Test in Europe Conference (DATE 2026, CCF-B)},
+  year = {2026},
+  month = mar,
+  doi = {10.23919/DATE69613.2026.11539465},
+  keywords = {Integer-only, Cross-modal}
+}
+
+@article{zhu2025mata,
+  title = {MATA: A Memory-Efficient Attention Accelerator for LLMs Exploiting Look-Back KV Cache Pruning},
+  author = {Zeyu Zhu and Gang Li* and Tielong Liu and Zitao Mo and Xiaoyao Liang and Jian Cheng*},
+  journal = {IEEE Transactions on Computers (2025, CCF-A)},
+  year = {2025},
+  month = nov,
+  url = {https://ieeexplore.ieee.org/document/11218945},
+  preview = {mata.png},
+  description = {An LLM attention accelerator co-designing Look-Back KV cache pruning, an O(N) Slice Top-K engine, and Adaptive Dataflow for up to 3.56x speedup and 2.04x energy savings.},
+  abstract = {DRAM accesses induced by KV Cache dominate autoregressive attention in decoder-only LLMs. We propose MATA, a Memory-efficient ATtention Accelerator co-designing post-training Look-Back KV cache pruning to maintain a constant cache volume, a hardware Slice Top-K engine with O(N) complexity, and an Adaptive Dataflow maximizing PE array utilization across prefill and generation phases. MATA achieves average speedups of 3.56x and 2.23x and energy savings of 2.04x and 1.56x over SpAtten and FACT.},
+  keywords = {LLM, KV Cache, Attention Accelerator}
+}
+
+@inproceedings{pei2025gcc,
+  title = {GCC: A 3DGS Inference Architecture with Gaussian-Wise and Cross-Stage Conditional Processing},
+  author = {Minnan Pei and Gang Li and Junwen Si and Zeyu Zhu and Zitao Mo and Peisong Wang and Zhuoran Song and Xiaoyao Liang and Jian Cheng},
+  booktitle = {IEEE/ACM International Symposium on Microarchitecture (MICRO 2025, CCF-A)},
+  year = {2025},
+  month = oct,
+  url = {https://arxiv.org/abs/2507.15300},
+  keywords = {Architecture, 3DGS}
+}
+
+@inproceedings{chen2025heat,
+  title = {HEAT: NPU-NDP Heterogeneous Architecture for Transformer-Empowered Graph Neural Networks},
+  author = {Ruiyang Chen and Zhuoran Song and Yicheng Zheng and Zeyu Zhu and Gang Li and Naifeng Jing and Xiaoyao Liang and Haibing Guan},
+  booktitle = {IEEE/ACM International Symposium on Microarchitecture (MICRO 2025, CCF-A)},
+  year = {2025},
+  month = oct,
+  url = {https://dblp.org/rec/conf/micro/ChenSZZ0JLG25},
+  keywords = {Architecture, GNN, Transformer}
+}
+
+@inproceedings{zhu2024fastgl,
+  selected = {true},
+  title = {FastGL: A GPU-Efficient Framework for Accelerating Sampling-Based GNN Training at Large Scale},
+  author = {Zeyu Zhu and Peisong Wang and Qinghao Hu and Gang Li and Xiaoyao Liang and Jian Cheng*},
+  booktitle = {29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS 2024, CCF-A)},
+  year = {2024},
+  month = apr,
+  doi = {10.1145/3622781.3674167},
+  url = {https://arxiv.org/abs/2409.14939},
+  code = {https://github.com/weihai-98/fastgl-ae},
+  preview = {fastgl.png},
+  description = {A GPU-efficient large-scale GNN training framework jointly optimizing sampling, memory IO, and computation via Match-Reorder, Memory-Aware Computation, and Fused-Map for 1.5x-11.8x speedups.},
+  abstract = {Sampling-based GNN training faces bottlenecks across subgraph sampling, memory IO, and computation. We propose FastGL, which introduces Match-Reorder to exploit mini-batch graph overlap and reduce host-GPU traffic, Memory-Aware Computation leveraging GPU memory hierarchy to mitigate irregular access, and Fused-Map sampling to eliminate synchronization overhead. FastGL achieves average speedups of 11.8x, 2.2x, and 1.5x over PyG, DGL, and GNNLab.},
+  keywords = {GPU, GNN Training, ML Systems}
+}
+
+@inproceedings{zhu2024mega,
+  selected = {true},
+  title = {MEGA: A Memory-Efficient GNN Accelerator Exploiting Degree-Aware Mixed-Precision Quantization},
+  author = {Zeyu Zhu# and Fanrong Li# and Gang Li* and Zejian Liu and Zitao Mo and Qinghao Hu and Xiaoyao Liang and Jian Cheng*},
+  booktitle = {IEEE International Symposium on High-Performance Computer Architecture (HPCA 2024, CCF-A)},
+  year = {2024},
+  month = mar,
+  url = {https://arxiv.org/abs/2311.09775},
+  code = {https://github.com/weihai-98/A-2Q},
+  preview = {mega.png},
+  description = {An algorithm-hardware co-designed GNN accelerator featuring Degree-Aware mixed-precision quantization, Adaptive-Package compression, and Condense-Edge scheduling for up to 38.3x speedup.},
+  abstract = {DRAM access latency and energy dominate GNN inference accelerators. We propose MEGA, combining Degree-Aware mixed-precision quantization with a heterogeneous accelerator architecture, an Adaptive-Package sparse data format, and Condense-Edge scheduling. Implemented in a 28nm technology node, MEGA achieves average speedups of 38.3x, 7.1x, 4.0x, and 3.6x and energy savings of 47.6x, 7.2x, 5.4x, and 4.5x over HyGCN, GCNAX, GROW, and SGCN.},
+  keywords = {GNN Accelerator, Hardware, Mixed-Precision Quantization}
+}
+
+@inproceedings{zhu2023a2q,
+  selected = {true},
+  title = {A2Q: Aggregation-Aware Quantization for Graph Neural Networks},
+  author = {Zeyu Zhu and Fanrong Li and Zitao Mo and Qinghao Hu and Gang Li and Zejian Liu and Xiaoyao Liang and Jian Cheng*},
+  booktitle = {International Conference on Learning Representations (ICLR 2023, CCF-A)},
+  year = {2023},
+  month = may,
+  url = {https://openreview.net/forum?id=7L2mgi0TNEP},
+  code = {https://github.com/weihai-98/A-2Q},
+  preview = {a2q.png},
+  description = {An aggregation-aware mixed-precision quantization method for GNNs with Local Gradient supervision and Nearest Neighbor generalization, achieving up to 18.6x compression with negligible accuracy loss.},
+  abstract = {We propose Aggregation-Aware mixed-precision Quantization (A2Q) for Graph Neural Networks, automatically learning per-node quantization bitwidths according to graph topology. To mitigate vanishing gradients caused by sparse connections, we introduce Local Gradient supervision alongside a Nearest Neighbor Strategy for unseen graphs. Across eight node-level and graph-level benchmarks, A2Q achieves up to 18.6x compression (1.70-bit) with negligible accuracy loss and up to 2x hardware speedup.},
+  keywords = {GNN, Quantization, Model Compression}
+}

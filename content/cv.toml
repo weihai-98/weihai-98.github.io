@@ -1,0 +1,5 @@
+type = "text"
+title = "Curriculum Vitae"
+description = "Academic background, research experience, honors, and full PDF CV."
+source = "cv.md"
+pdf = "/zhuzeyu_cv.pdf"

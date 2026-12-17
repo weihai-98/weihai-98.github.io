@@ -1,0 +1,28 @@
+type = "card"
+title = "Awards"
+description = "Honors and scholarships received during graduate and undergraduate studies."
+
+[[items]]
+title = "China University of Chinese Academy of Sciences Climbing Scholarship"
+subtitle = "University of Chinese Academy of Sciences"
+date = "2024"
+
+[[items]]
+title = "Merit Student of University of Chinese Academy of Sciences"
+subtitle = "University of Chinese Academy of Sciences"
+date = "2023"
+
+[[items]]
+title = "Outstanding Graduate of Zhejiang University"
+subtitle = "Zhejiang University"
+date = "2021"
+
+[[items]]
+title = "Arawana Scholarship (Top 1%)"
+subtitle = "Zhejiang University"
+date = "2019"
+
+[[items]]
+title = "Merit Student of Zhejiang University"
+subtitle = "Zhejiang University"
+date = "2018"

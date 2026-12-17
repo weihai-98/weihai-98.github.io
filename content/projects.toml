@@ -1,0 +1,17 @@
+type = "card"
+title = "Projects"
+description = "Selected hardware and systems engineering projects."
+
+[[items]]
+title = "FPGA-Based LLM Edge Accelerator with Bitstream Quantization"
+subtitle = "Key Contributor"
+date = "2023.9 - 2024.7"
+content = "Designed KV Cache rearrangement units, FP16/INT8 MAC operators, DMA memory pathways, simulation and verification flows, and validated the accelerator on a VHK158 board."
+tags = ["FPGA", "LLM Accelerator", "KV Cache", "Quantization", "VHK158"]
+
+[[items]]
+title = "FPGA-Based CNN Edge Accelerator with Model Quantization"
+subtitle = "Project Leader"
+date = "2021.2 - 2021.7"
+content = "Built a low-power CNN accelerator on Ultra96 V2 with systolic-array dataflow, custom compute and memory units, an instruction set, a compiler path, and 8-bit fixed-point quantization."
+tags = ["FPGA", "CNN Accelerator", "Systolic Array", "Compiler", "Ultra96 V2"]
